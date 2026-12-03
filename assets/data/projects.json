@@ -36,14 +36,24 @@
     "status": "In Progress",
     "focus": "Introductory programming",
     "description": [
-      "I’m preparing to learn more Python and try Microsoft MakeCode for this project.",
-      "I also plan to put together a presentation; I’ll add the finished work and what I learned once the project is complete."
+      "I took part in hands-on programming lessons and group activities.",
+      "Our class shared project work and practiced programming together."
     ],
     "tools": ["Learning Python", "Microsoft MakeCode", "Presentation"],
-    "image": null,
-    "imageAlt": "",
-    "mediaPlaceholder": "code-workshop",
-    "links": []
+    "images": [
+      {
+        "src": "assets/images/project2-hour-of-code.jpg",
+        "alt": "Collage of our programming class, with students presenting and working on coding activities.",
+        "width": 1289,
+        "height": 753
+      }
+    ],
+    "links": [
+      {
+        "label": "Watch the Hour of Code project video",
+        "url": "https://youtu.be/blugaRD8nOg"
+      }
+    ]
   },
   {
     "id": "robotics",
@@ -51,14 +61,24 @@
     "status": "In Progress",
     "focus": "Robotics and problem solving",
     "description": [
-      "For this project, I plan to work with a LEGO EV3 robot and use Microsoft MakeCode.",
-      "The work will also involve drawing and problem solving; I’ll add the robot and my completed work when it is ready."
+      "Our team built and programmed a LEGO EV3 robot to follow a route marked on the floor.",
+      "We worked together to plan the route, test the robot, and refine its program."
     ],
     "tools": ["LEGO EV3", "Microsoft MakeCode", "Drawing", "Problem solving"],
-    "image": null,
-    "imageAlt": "",
-    "mediaPlaceholder": "robotics",
-    "links": []
+    "images": [
+      {
+        "src": "assets/images/project3-robotics.jpg",
+        "alt": "Collage showing our team planning and programming a LEGO EV3 robot, then testing it on a taped floor course.",
+        "width": 1289,
+        "height": 753
+      }
+    ],
+    "links": [
+      {
+        "label": "Watch the robotics project video",
+        "url": "https://youtu.be/QOVEZsWziTA"
+      }
+    ]
   },
   {
     "id": "personal-portfolio",

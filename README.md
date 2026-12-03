@@ -21,15 +21,16 @@ state, supply voltage, and whether current is flowing.
 
 ### Projects
 
-![Desktop screenshot of the projects page with the completed breadboard project, upcoming Hour of Code and Robotics projects, and portfolio project](assets/images/projects.png)
+![Desktop screenshot of the projects page with the breadboard project, Hour of Code and Robotics project cards, and portfolio project](assets/images/projects.png)
 
 Project cards are present in the HTML first, so the page still has content when
 JavaScript is unavailable. JavaScript enhances them with
 [`assets/data/projects.json`](assets/data/projects.json); if that data cannot be
 loaded, the static cards remain visible with a retry option. The page includes
 the SITE 1101 breadboard project and photos, Hour of Code and Robotics cards
-marked **In Progress**, and a project entry for this portfolio. The breadboard
-team project video is linked from its card. Project cards show their focus, tools
+marked **In Progress**, and a project entry for this portfolio. The Hour of Code
+and robotics cards include project photos and video links; the breadboard team
+project video is also linked from its card. Project cards show their focus, tools
 or components, and status; planned projects use original inline SVG illustrations.
 The SITE 1101 carousel starts with the breadboard photo and includes previous/next
 controls and pagination dots. Cards open keyboard-operable case-study sheets

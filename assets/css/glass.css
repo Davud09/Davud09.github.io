@@ -453,7 +453,6 @@ body .voltage-toast.voltage-toast {
   .language-list li:hover::after,
   .currently-section:hover::after,
   .home-vitals:hover::after,
-  .circuit-toy:hover::after,
   .workshop:hover::after,
   .station-panel:hover::after,
   .achievement-panel:hover::after,
