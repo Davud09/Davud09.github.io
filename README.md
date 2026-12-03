@@ -145,4 +145,4 @@ Open [http://localhost:8000](http://localhost:8000) and stop the server with
 
 - [GitHub profile](https://github.com/Davud09)
 - [LinkedIn](https://www.linkedin.com/in/davud-idrisov-333a382b0/)
-- Email: [didrisov28062@ada.edu.az](mailto:didrisov28062@ada.edu.az)
+- Contact: [LinkedIn](https://www.linkedin.com/in/davud-idrisov-333a382b0/)
